@@ -1,0 +1,161 @@
+:root {
+  color-scheme: light;
+  accent-color: #176354;
+}
+
+body {
+  margin: 0;
+  background: #eef4f0;
+  color: #19352e;
+  font-family: system-ui, sans-serif;
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+a {
+  color: #145b4b;
+  text-underline-offset: .18em;
+}
+
+a:focus-visible {
+  outline: 3px solid #b15c21;
+  outline-offset: 4px;
+}
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .45rem 1.6rem;
+  padding: .8rem 1rem;
+  background: #14382f;
+}
+
+.site-nav a {
+  color: #f5fff9;
+  font-weight: 650;
+}
+
+.page {
+  max-width: 70rem;
+  margin: 0 auto;
+  padding: 0 clamp(1rem, 4vw, 2.5rem);
+}
+
+.intro {
+  display: grid;
+  grid-template-columns: 4fr 5fr;
+  align-items: center;
+  gap: clamp(1.5rem, 5vw, 4rem);
+  padding: clamp(2rem, 7vw, 5rem) 0 2rem;
+}
+
+.intro-copy {
+  align-self: center;
+  max-width: 32rem;
+}
+
+.location {
+  margin-bottom: .45rem;
+  color: #285f51;
+  font-weight: 650;
+}
+
+h1, h2 {
+  margin: 0;
+  font-family: Georgia, serif;
+  line-height: 1.1;
+}
+
+h1 {
+  font-size: clamp(2.6rem, 7vw, 5.1rem);
+}
+
+h2 {
+  font-size: clamp(1.55rem, 3.3vw, 2.25rem);
+}
+
+.primary-link {
+  display: inline-block;
+  padding: .65rem 1rem;
+  border-radius: .4rem;
+  background: #176354;
+  color: #fff;
+  font-weight: 650;
+}
+
+.mountain {
+  margin: 0;
+}
+
+.mountain img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: .65rem;
+}
+
+.mountain figcaption {
+  margin-top: .35rem;
+  color: #3d594f;
+  font-size: .9rem;
+}
+
+.planning {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  padding: clamp(1rem, 3vw, 1.8rem);
+  border: 1px solid #c3d4cc;
+  border-radius: .65rem;
+  background: #fff;
+  scroll-margin-top: 1rem;
+}
+
+ol {
+  padding-left: 1.4rem;
+}
+
+ol > li + li {
+  margin-top: .8rem;
+}
+
+ul {
+  padding-left: 1.4rem;
+}
+
+.dashboard {
+  margin-top: 1rem;
+}
+
+iframe {
+  display: block;
+  width: 100%;
+  margin-bottom: .55rem;
+  border: 0;
+  border-radius: .35rem;
+  background: #eef4f0;
+}
+
+.video {
+  height: auto;
+  aspect-ratio: 16 / 9;
+}
+
+.tableau {
+  min-height: 48rem;
+}
+
+.site-footer {
+  padding: 1.5rem;
+  text-align: center;
+}
+
+@media (max-width: 47rem) {
+  .intro, .planning {
+    grid-template-columns: 1fr;
+  }
+}
